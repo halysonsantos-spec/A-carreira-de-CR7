@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A carreira de CR7</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #212529;
+        }
+
+        /* Cabeçalho azul escuro igual ao da imagem */
+        header {
+            background-color: #0b3963;
+            color: #ffffff;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #e0e6ed;
+        }
+
+        /* Grade dos cartões (3 colunas) */
+        .container {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        /* Estilo de cada quadrado/cartão */
+        .card {
+            background-color: #ffffff;
+            border-radius: 6px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            border: 1px solid #eaeaea;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .icone {
+            font-size: 40px;
+            margin-bottom: 18px;
+        }
+
+        .card h2 {
+            font-size: 19px;
+            margin-bottom: 12px;
+            color: #111111;
+            line-height: 1.3;
+        }
+
+        .subtitulo {
+            font-size: 12px;
+            font-weight: bold;
+            color: #222222;
+            margin-bottom: 12px;
+        }
+
+        .descricao {
+            font-size: 13px;
+            color: #555555;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .fonte {
+            font-size: 12px;
+            color: #333333;
+            margin-bottom: 15px;
+        }
+
+        .fonte a {
+            color: #0b3963;
+            text-decoration: underline;
+        }
+
+        /* Botões de curtida e reação na base do cartão */
+        .reacoes {
+            display: flex;
+            gap: 6px;
+            margin-top: auto;
+        }
+
+        .btn-reacao {
+            background-color: #f1f3f5;
+            border: 1px solid #cccccc;
+            border-radius: 3px;
+            padding: 3px 8px;
+            font-size: 12px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .btn-reacao:hover {
+            background-color: #e2e6ea;
+        }
+
+        /* Responsividade para celulares e tablets */
+        @media (max-width: 850px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>A carreira de CR7</h1>
+        <p>Conquistas, recordes e os principais troféus da trajetória de Cristiano Ronaldo.</p>
+    </header>
+
+    <main class="container">
+        <!-- Quadrado 1 -->
+        <article class="card">
+            <div class="icone">🏆</div>
+            <h2>5x UEFA Champions League</h2>
+            <p class="subtitulo">Clubes: Manchester United e Real Madrid</p>
+            <p class="descricao">
+                Maior artilheiro da história da competição, Cristiano conquistou o torneio em 2008 pelo United e quatro vezes pelo Real Madrid (2014, 2016, 2017 e 2018).
+            </p>
+            <p class="fonte">Competição: <a href="#">UEFA</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Quadrado 2 -->
+        <article class="card">
+            <div class="icone">⚽</div>
+            <h2>5x Bola de Ouro (Ballon d'Or)</h2>
+            <p class="subtitulo">Prêmio Individual: Melhor do Mundo</p>
+            <p class="descricao">
+                Eleito o melhor jogador do planeta em cinco oportunidades (2008, 2013, 2014, 2016 e 2017), protagonizando uma das maiores eras do futebol mundial.
+            </p>
+            <p class="fonte">Premiação: <a href="#">France Football</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Quadrado 3 -->
+        <article class="card">
+            <div class="icone">🇵🇹</div>
+            <h2>Eurocopa e Liga das Nações</h2>
+            <p class="subtitulo">Seleção: Portugal</p>
+            <p class="descricao">
+                Liderou a seleção portuguesa nos primeiros grandes títulos de sua história: a Eurocopa de 2016, na França, e a UEFA Nations League de 2019, em casa.
+            </p>
+            <p class="fonte">Seleção: <a href="#">FPF</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Quadrado 4 -->
+        <article class="card">
+            <div class="icone">🌍</div>
+            <h2>4x Mundial de Clubes da FIFA</h2>
+            <p class="subtitulo">Clubes: Manchester United e Real Madrid</p>
+            <p class="descricao">
+                Conquistou o topo do mundo por clubes em 2008 com o Manchester United e repetiu o feito em 2014, 2016 e 2017 vestindo a camisa do Real Madrid.
+            </p>
+            <p class="fonte">Competição: <a href="#">FIFA</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Quadrado 5 -->
+        <article class="card">
+            <div class="icone">🥇</div>
+            <h2>7x Ligas Nacionais (Inglaterra, Espanha e Itália)</h2>
+            <p class="subtitulo">Premier League, La Liga e Serie A</p>
+            <p class="descricao">
+                Campeão nas três maiores ligas da Europa: 3 Premier Leagues (United), 2 La Ligas (Real Madrid) e 2 Campeonatos Italianos (Juventus).
+            </p>
+            <p class="fonte">Clubes: <a href="#">Europa</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+
+        <!-- Quadrado 6 -->
+        <article class="card">
+            <div class="icone">👟</div>
+            <h2>4x Chuteira de Ouro Europeia</h2>
+            <p class="subtitulo">Artilharia: Temporadas Europeias</p>
+            <p class="descricao">
+                Premiado como o maior goleador das ligas nacionais europeias nas temporadas 2007–08, 2010–11, 2013–14 e 2014–15 com marcas históricas de gols.
+            </p>
+            <p class="fonte">Premiação: <a href="#">ESM</a></p>
+            <div class="reacoes">
+                <button class="btn-reacao">❤️ <span>0</span></button>
+                <button class="btn-reacao">👏 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
